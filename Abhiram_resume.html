@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R Abhiram - Resume</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; /* Modern font stack */
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+            font-size: 11pt;
+        }
+        .container {
+            display: flex;
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: #fff;
+            box-shadow: 0 0 15px rgba(0,0,0,0.07); /* Softer shadow */
+        }
+        .sidebar {
+            width: 280px;
+            background-color: #eef2f5;
+            padding: 25px;
+            color: #2c3e50;
+        }
+        .sidebar h2 {
+            font-size: 1.3em;
+            color: #34495e;
+            border-bottom: 2px solid #bdc3c7;
+            padding-bottom: 8px;
+            margin-top: 0;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px; /* Added for polish */
+        }
+        .sidebar ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+        }
+        .sidebar ul li {
+            margin-bottom: 10px; /* Increased spacing */
+            font-size: 0.95em;
+            display: flex; /* For icon alignment */
+            align-items: center;
+        }
+        .sidebar a {
+            color: #3498db; /* Matched to main accent color */
+            text-decoration: none;
+            transition: color 0.2s ease-in-out;
+        }
+        .sidebar a:hover {
+            color: #2980b9; /* Slightly darker on hover */
+            text-decoration: underline;
+        }
+        .icon { /* Style for contact icons */
+            width: 1.1em;
+            height: 1.1em;
+            margin-right: 8px;
+            fill: #34495e;
+        }
+        .main-content {
+            flex-grow: 1;
+            padding: 25px;
+        }
+        .header h1 {
+            font-size: 2.4em; /* Slightly larger */
+            margin: 0 0 5px 0;
+            color: #2c3e50;
+            letter-spacing: 0.5px;
+        }
+        .header p {
+            font-size: 1.2em;
+            margin: 0 0 20px 0;
+            color: #3498db; /* Use accent color for title */
+            font-weight: bold;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section h2 {
+            font-size: 1.5em;
+            color: #34495e;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-top: 0;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px; /* Added for polish */
+        }
+        .section p, .section ul {
+            margin-bottom: 10px;
+        }
+        .section ul {
+            padding-left: 20px;
+        }
+        .section ul li {
+            margin-bottom: 8px; /* Spacing for lists */
+        }
+        .project-item {
+            margin-bottom: 20px; /* Space between projects */
+        }
+        .project-item strong {
+            font-size: 1.1em;
+            display: block;
+            margin-bottom: 3px;
+            color: #2c3e50;
+        }
+        .project-item em {
+            font-size: 0.9em;
+            color: #777;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .education-item strong {
+            display: block;
+            font-size: 1.1em;
+        }
+        .education-item span {
+            display: block;
+            font-size: 0.95em;
+            color: #555;
+        }
+        .education-item .date {
+            font-style: italic;
+            color: #777;
+            font-size: 0.9em;
+        }
+
+        @media print {
+            body {
+                background-color: #fff;
+                font-size: 10pt;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+                max-width: 100%;
+            }
+            .sidebar {
+                background-color: #f0f0f0 !important;
+                color: #000 !important;
+                -webkit-print-color-adjust: exact; 
+                print-color-adjust: exact;
+            }
+            .icon { fill: #000 !important; }
+            .sidebar a, .main-content h1, .main-content h2, .main-content p, .header p {
+                color: #000 !important;
+            }
+            .sidebar a { text-decoration: none; }
+            .section h2 { border-bottom: 2px solid #ccc; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <section>
+                <h2>Contact</h2>
+                <ul>
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20,4H4C2.9,4,2,4.9,2,6v12c0,1.1,0.9,2,2,2h16c1.1,0,2-0.9,2-2V6C22,4.9,21.1,4,20,4z M20,8l-8,5L4,8V6l8,5l8-5V8z"/></svg>
+                        <a href="mailto:abhiram.r.anusha@gmail.com">abhiram.r.anusha@gmail.com</a>
+                    </li>
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+                        +91 97390 71961
+                    </li>
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,2C8.13,2 5,5.13 5,9c0,5.25 7,13 7,13s7-7.75 7-13C19,5.13 15.87,2 12,2z M12,11.5c-1.38,0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5,1.12 2.5,2.5S13.38,11.5 12,11.5z"/></svg>
+                        Bengaluru, India
+                    </li>
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,3A2,2 0 0,1 21,5V19A2,2 0 0,1 19,21H5A2,2 0 0,1 3,19V5A2,2 0 0,1 5,3H19M18.5,18.5V13.2A3.26,3.26 0 0,0 15.24,9.94C14.39,9.94 13.4,10.43 13,11.1V10.13H10.13V18.5H13V13.57C13,12.8 13.69,12.13 14.43,12.13C15.17,12.13 15.87,12.8 15.87,13.57V18.5H18.5M6.88,8.56A1.68,1.68 0 0,0 8.56,6.88C8.56,6 8,5.44 7.22,5.44C6.44,5.44 5.88,6 5.88,6.88C5.88,7.76 6.44,8.56 7.22,8.56M7.17,18.5V10.13H5.88V18.5H7.17Z" /></svg>
+                        <a href="https://linkedin.com/in/your-profile" target="_blank">LinkedIn Profile</a>
+                    </li>
+                </ul>
+            </section>
+            <section>
+                <h2>Languages</h2>
+                <ul>
+                    <li>English (Fluent)</li>
+                    <li>Kannada (Native)</li>
+                    <li>Hindi (Proficient)</li>
+                    <li>Telugu (Proficient)</li>
+                    <li>Tamil (Basic)</li>
+                </ul>
+            </section>
+            <section>
+                <h2>Technical Skills</h2>
+                <ul>
+                    <li>Python</li>
+                    <li>Machine Learning</li>
+                    <li>Deep Learning</li>
+                    <li>LangChain</li>
+                    <li>Scikit-learn, Pandas, NumPy</li>
+                    <li>Google Gemini API</li>
+                    <li>Data Structures & Algorithms</li>
+                    <li>Git, ngrok</li>
+                    <li>JavaScript, HTML5, CSS3</li>
+                </ul>
+            </section>
+        </aside>
+        <main class="main-content">
+            <header class="header">
+                <h1>R Abhiram</h1>
+            </header>
+
+            <section class="section">
+                <h2>Professional Summary</h2>
+                <p>A highly motivated and results-driven Computer Science Engineering undergraduate with a fervent passion for Machine Learning and Python development. Demonstrates a strong foundation in core CS principles and practical experience through impactful academic and personal projects. Eager to apply acquired knowledge and a quick-learning aptitude to contribute significantly to a challenging role within the AI/ML domain. Proven ability to solve complex problems and a genuine enthusiasm for pioneering advancements in technology.</p>
+            </section>
+
+            <section class="section">
+                <h2>Education</h2>
+                <div class="education-item">
+                    <strong>Cambridge Institute of Technology (VTU)</strong>
+                    <span><em>Bachelor of Engineering (B.E.) in Computer Science & Engineering</em></span>
+                    <span class="date">Expected Graduation: 2026 | Bengaluru, India</span>
+                </div>
+                <br>
+                <div class="education-item">
+                    <strong>HMR International School</strong>
+                    <span><em>12th Grade (CBSE Board)</em></span>
+                    <span class="date">Completed: 2022</span>
+                </div>
+                <br>
+                <div class="education-item">
+                    <strong>Sri Chaitanya Techno School</strong>
+                    <span><em>10th Grade (CBSE Board)</em></span>
+                    <span class="date">Completed: 2020</span>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Technical Proficiencies</h2>
+                <ul>
+                    <li><strong>Programming Languages:</strong> Python (Advanced), JavaScript (Intermediate), HTML5, CSS3</li>
+                    <li><strong>Generative AI & NLP:</strong> LangChain, Google Gemini API, RAG Systems, Tesseract OCR, PaddleOCR, Vector Databases (FAISS)</li>
+                    <li><strong>Machine Learning:</strong> Core Algorithms, Data Preprocessing, Feature Engineering, Model Evaluation, Model Optimization (Quantization)</li>
+                    <li><strong>ML/DL Libraries:</strong> Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, OpenCV, Foundational Keras & TensorFlow</li>
+                    <li><strong>Tools & Platforms:</strong> Git, GitHub, VS Code, Jupyter Notebooks, ngrok, Linux Environment</li>
+                    <li><strong>Core Competencies:</strong> Data Structures & Algorithms, Object-Oriented Programming (OOP), Problem-Solving, SDLC Basics</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Project Portfolio</h2>
+                <div class="project-item">
+                    <strong>LLM-Powered RAG System for Large Document Analysis</strong>
+                    <p>Developed a sophisticated Retrieval-Augmented Generation (RAG) system to enable natural language querying of extensive document repositories. The system ingests and processes large PDF documents, creating a searchable vector index. Utilized the Google Gemini API via LangChain for intelligent response generation, with ngrok exposing the local service for remote access and demonstration.</p>
+                    <em>Key Technologies: Python, LangChain, Google Gemini API, Vector Databases (FAISS), ngrok, PyPDF.</em>
+                </div>
+                <div class="project-item">
+                    <strong>AI Prompt Enhancer for Kaggle 5-Day Gen AI Course</strong>
+                    <p>Engineered a dynamic prompt enhancement system that interactively refines user inputs through context-aware questions, significantly improving prompt clarity and generative AI output quality. Developed adaptive logic that leverages an evolving understanding of the user's intent.</p>
+                    <em>Key Technologies: Python, Natural Language Processing (NLP) concepts.</em>
+                </div>
+                <div class="project-item">
+                    <strong>LLM Quantization (INT4, INT3) – Academic Project</strong>
+                    <p>Conducted a comprehensive investigation into INT4 and INT3 quantization techniques for Large Language Models (LLMs), focusing on optimizing model efficiency without substantial performance degradation. Executed systematic benchmarking to analyze the trade-offs between performance and accuracy.</p>
+                    <em>Key Learnings: Model Optimization, Performance Benchmarking, Efficiency in ML.</em>
+                </div>
+                <div class="project-item">
+                    <strong>Intelligent Parking Management System – Web Application</strong>
+                    <p>Led the development of a full-stack web-based parking management solution, employing Python for robust backend logic and HTML, CSS, and JavaScript for an intuitive, responsive user interface. Integrated features for real-time slot booking and dynamic availability tracking.</p>
+                    <em>Key Technologies: Python, HTML, CSS, JavaScript, Web Frameworks.</em>
+                </div>
+                <div class="project-item">
+                    <strong>Advanced Text Recognition (OCR) Engine</strong>
+                    <p>Developed a high-accuracy text extraction engine for diverse inputs including handwritten notes and printed documents by integrating Tesseract and PaddleOCR. Prototyped video OCR via frame-by-frame analysis, extending text recognition capabilities to dynamic media.</p>
+                    <em>Key Technologies: Python, Tesseract OCR, PaddleOCR, OpenCV.</em>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
